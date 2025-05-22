@@ -4,6 +4,8 @@
  * Bootstraps Vuetify and other plugins then mounts the App`
  */
 
+import '@/styles/main.css'
+
 // Plugins
 import { registerPlugins } from '@/plugins'
 
@@ -15,6 +17,7 @@ import { createApp } from 'vue'
 
 // Styles
 import 'unfonts.css'
+
 
 const app = createApp(App)
 

@@ -1,0 +1,447 @@
+[
+  {
+    "title": "AI写作工具",
+    "value": "cate-1",
+    "icon": "mdi-pen",
+    "navItems": [
+      {
+        "title": "讯飞绘文",
+        "desc": "免费AI写作工具，5分钟生成一篇原创稿。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2024/08/turbodesk-logo.png",
+        "href": "https://www.baidu.com"
+      },
+      {
+        "title": "笔灵AI写作",
+        "desc": "面向专业写作领域的AI写作工具。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/07/ibiling-icon.png",
+        "href": "https://ibiling.cn"
+      },
+      {
+        "title": "火山写作",
+        "desc": "字节推出的免费AI写作助手（已合并至豆包）。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/03/huoshan-writing-icon.png",
+        "href": "https://www.baidu.com"
+      },
+      {
+        "title": "新华妙笔",
+        "desc": "新华社推出的AI公文写作平台。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/12/xinhua-miaobi-icon.png",
+        "href": "https://miaobi.xinhuaskl.com"
+      },
+      {
+        "title": "笔灵AI小说",
+        "desc": "笔灵推出的AI小说生成和创作工具。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2024/09/biling-novel-logo.png",
+        "href": "https://ibiling.cn"
+      },
+      {
+        "title": "讯飞文书",
+        "desc": "国产大模型AI公文写作工具。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2025/01/gw-iflydocs-logo.png",
+        "href": "https://gw.iflydocs.com"
+      },
+      {
+        "title": "蛙蛙写作",
+        "desc": "AI小说和内容创作工具。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/12/suno-ai-icon.png",
+        "href": "https://www.baidu.com"
+      },
+      {
+        "title": "墨狐AI",
+        "desc": "短篇小说AI写作助手，专为网文小说作者设计。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2025/02/songguoai-logo.png",
+        "href": "https://www.baidu.com"
+      },
+      {
+        "title": "Paperpal",
+        "desc": "英文论文写作助手。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2024/07/lang123-logo.png",
+        "href": "https://www.editage.cn"
+      },
+      {
+        "title": "稿易AI论文",
+        "desc": "AI论文写作助手，免费生成2000字大纲。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2024/08/MemoAI-logo1.png",
+        "href": "https://www.baidu.com"
+      },
+      {
+        "title": "千笔AI论文",
+        "desc": "全网首家论文无限改稿平台。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2024/01/aipaperpass-icon.png",
+        "href": "https://www.baidu.com"
+      },
+      {
+        "title": "66AI论文",
+        "desc": "高质量、低查重、低AIGC率的AI论文写作工具。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2024/08/Reddo-logo.png",
+        "href": "https://www.baidu.com"
+      },
+      {
+        "title": "绘蛙AI文案",
+        "desc": "种草文案写作工具，免费爆文改写。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/03/quillbot-icon.png",
+        "href": "https://www.baidu.com"
+      },
+      {
+        "title": "稿定AI文案",
+        "desc": "小红书、公众号、短视频AI文案生成工具。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/doubao-icon.png",
+        "href": "https://www.gaoding.com"
+      },
+      {
+        "title": "秘塔写作猫",
+        "desc": "AI写作，文章自成。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/04/upscayl-icon.png",
+        "href": "https://www.baidu.com"
+      },
+      {
+        "title": "松果AI写作",
+        "desc": "AI写作工具，支持批量生成文章。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2024/05/marscode-icon.png",
+        "href": "https://www.baidu.com"
+      },
+      {
+        "title": "QuillBot",
+        "desc": "AI英/德语写作润色和改进工具。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/03/upscale-media-icon.png",
+        "href": "https://www.quillbot.com"
+      },
+      {
+        "title": "小鱼AI写作",
+        "desc": "一站式AI写作平台，一键生成高质量原创内容。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/12/pika-icon.png",
+        "href": "https://www.baidu.com"
+      },
+      {
+        "title": "光速写作",
+        "desc": "AI写作、PPT生成工具，单篇最长15000字。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2024/05/coderider-icon.png",
+        "href": "https://www.baidu.com"
+      },
+      {
+        "title": "讯飞写作",
+        "desc": "科大讯飞推出的AI智能写作助手。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2025/04/hailuoai-logo.png",
+        "href": "https://www.baidu.com"
+      },
+      {
+        "title": "橙篇",
+        "desc": "百度推出的AI长文理解和内容创作工具。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2024/07/Exa-AI-logo.png",
+        "href": "https://www.baidu.com"
+      }
+    ]
+  },
+  {
+    "title": "AI图像工具",
+    "value": "cate-2",
+    "icon": "mdi-draw",
+    "currentChildrenIndex": 0,
+    "children": [
+      {
+        "title": "常用AI图像工具",
+        "value": "2.1",
+        "navItems": [
+          {
+            "title": "LiblibAI",
+            "desc": "国内领先的AI图像创作平台和模型分享社区",
+            "img": "https://ai-bot.cn/wp-content/uploads/2023/12/bige-ai-ppt-icon.png",
+            "href": "https://www.liblib.ai"
+          },
+          {
+            "title": "阿贝智能",
+            "desc": "一站式AI绘本创作平台，支持故事生成、图片自动生成、智能配音等功能",
+            "img": "https://ai-bot.cn/wp-content/uploads/2023/03/lovo-ai-icon.png",
+            "href": "https://www.abesmart.com"
+          },
+          {
+            "title": "即梦",
+            "desc": "抖音旗下免费AI图片创作工具，支持多种风格的图像生成",
+            "img": "https://ai-bot.cn/wp-content/uploads/2024/11/xiwobaiban-logo2.png",
+            "href": "https://jimeng.paluai.com"
+          },
+          {
+            "title": "堆友AI反应堆",
+            "desc": "阿里旗下堆友推出的多风格AI绘画生成器，支持多种艺术风格的图像生成",
+            "img": "https://ai-bot.cn/wp-content/uploads/2024/03/chatppt-new-logo.png",
+            "href": "https://www.douyouai.com"
+          },
+          {
+            "title": "WHEE",
+            "desc": "美图推出的AI图片和绘画创作生成平台，支持多种绘画风格",
+            "img": "https://ai-bot.cn/wp-content/uploads/2025/05/HaiSnap-logo.png",
+            "href": "https://www.meitu.com/whee"
+          },
+          {
+            "title": "秒画",
+            "desc": "商汤科技推出的免费AI作画和图片生成平台，支持高质量图像生成",
+            "img": "https://ai-bot.cn/wp-content/uploads/2025/05/rabbitos_intern_logo.jpg",
+            "href": "https://www.sensetime.com/miuhua"
+          }
+        ]
+      },
+      {
+        "title": "AI图片插画生成",
+        "value": "2.2",
+        "navItems": [
+          {
+            "title": "Midjourney",
+            "desc": "AI图像和插画生成工具，支持高质量图像生成",
+            "img": "https://ai-bot.cn/wp-content/uploads/2024/08/Koko-ai-logo.png",
+            "href": "https://www.midjourney.com"
+          },
+          {
+            "title": "Stable Diffusion",
+            "desc": "StabilityAI推出的文本到图像生成AI，支持多种风格的图像生成",
+            "img": "https://ai-bot.cn/wp-content/uploads/2024/05/googel-gemini-app-icon.webp",
+            "href": "https://stability.ai"
+          },
+          {
+            "title": "Civitai",
+            "desc": "免费的AI图像绘画作品和模型分享平台和社区",
+            "img": "https://ai-bot.cn/wp-content/uploads/2025/01/Junie-logo-1.png",
+            "href": "https://civitai.com"
+          },
+          {
+            "title": "TouchAI",
+            "desc": "AI绘画模型社区和在线生图平台，支持多种艺术风格的图像生成",
+            "img": "https://ai-bot.cn/wp-content/uploads/2024/08/genie-logo.png",
+            "href": "https://www.touchai.com"
+          }
+        ]
+      },
+      {
+        "title": "AI图片背景移除",
+        "value": "2.3",
+        "navItems": [
+          {
+            "title": "remove.bg",
+            "desc": "强大的AI图片背景移除工具，支持自动去除图片背景",
+            "img": "https://ai-bot.cn/wp-content/uploads/2023/08/doubao-icon.png",
+            "href": "https://www.remove.bg"
+          },
+          {
+            "title": "AI改图神器",
+            "desc": "万能图片在线编辑器，支持图片背景移除、编辑和修复",
+            "img": "https://ai-bot.cn/wp-content/uploads/2023/08/doubao-icon.png",
+            "href": "https://www.aigaitu.com"
+          }
+        ]
+      },
+      {
+        "title": "AI图片无损放大",
+        "value": "2.4",
+        "navItems": [
+          {
+            "title": "AI图片无损放大",
+            "desc": "在线AI图片无损放大工具，支持图片放大而不失真",
+            "img": "https://ai-bot.cn/wp-content/uploads/2023/08/doubao-icon.png",
+            "href": "https://www.aifangda.com"
+          }
+        ]
+      },
+      {
+        "title": "AI图片优化修复",
+        "value": "2.5",
+        "navItems": [
+          {
+            "title": "AI图片优化修复",
+            "desc": "在线AI图片优化修复工具，支持图片质量提升和修复",
+            "img": "https://ai-bot.cn/wp-content/uploads/2023/08/doubao-icon.png",
+            "href": "https://www.aixiufu.com"
+          }
+        ]
+      },
+      {
+        "title": "AI图片物体抹除",
+        "value": "2.6",
+        "navItems": [
+          {
+            "title": "AI图片物体抹除",
+            "desc": "在线AI图片物体抹除工具，支持去除图片中的不需要的物体",
+            "img": "https://ai-bot.cn/wp-content/uploads/2023/08/doubao-icon.png",
+            "href": "https://www.aichu.com"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "AI视频工具",
+    "value": "cate-3",
+    "icon": "mdi-video-box",
+    "navItems": [
+      {
+        "title": "智谱清影",
+        "desc": "根据文本或图片生成短视频，支持多种风格和背景音乐。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/iflycode-icon.png",
+        "href": "https://ai-bot.cn/ai-video-generation-tools/"
+      },
+      {
+        "title": "白日梦AI",
+        "desc": "提供AI视频生成服务，支持文本到视频的转换。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2024/04/gitlab-duo-chat-icon.png",
+        "href": "https://ai-bot.cn/ai-video-generation-tools/"
+      },
+      {
+        "title": "即梦AI",
+        "desc": "支持图像生成视频的AI工具，适用于短视频创作。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2024/05/so-csdn-logo.png",
+        "href": "https://ai-bot.cn/ai-video-generation-tools/"
+      },
+      {
+        "title": "PixVerse",
+        "desc": "提供多种特效的视频生成工具，支持文本和图像生成视频。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2025/02/Dify-logo.png",
+        "href": "https://ai-bot.cn/ai-video-generation-tools/"
+      },
+      {
+        "title": "YOYO",
+        "desc": "二次元动漫风格的视频生成平台，支持文本和图像生成视频。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/04/chuangkit-aiart-icon.png",
+        "href": "https://ai-bot.cn/ai-video-generation-tools/"
+      },
+      {
+        "title": "EasyAnimate",
+        "desc": "阿里推出的AI视频生成工具，支持文生视频和图生视频。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2025/02/miaoda-logo.png",
+        "href": "https://ai-bot.cn/ai-video-generation-tools/"
+      },
+      {
+        "title": "Sora",
+        "desc": "OpenAI开发的AI视频生成模型，支持根据文本生成视频。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/doubao-icon.png",
+        "href": "https://ai-bot.cn/ai-video-generation-tools/"
+      },
+      {
+        "title": "腾讯智影",
+        "desc": "支持文章转视频的AI工具，自动匹配素材，自动配音配乐。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/05/gaoding-design-icon.png",
+        "href": "https://ai-bot.cn/ai-video-generation-tools/"
+      }
+    ]
+  },
+  {
+    "title": "AI智能体",
+    "value": "cate-5",
+    "icon": "mdi-robot",
+    "navItems": [
+      {
+        "title": "豆包AI",
+        "desc": "字节跳动推出的免费AI智能助手，支持对话交流、AI搜索、PDF问答、图像生成等多种功能。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/doubao-icon.png",
+        "href": "https://www.doubao.ai/"
+      },
+      {
+        "title": "智谱清言",
+        "desc": "智谱AI推出的企业级AI智能体开发平台，支持多轮对话、创意写作、代码生成等功能。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/zhipu-icon.png",
+        "href": "https://www.zhipu.ai/"
+      },
+      {
+        "title": "Coze AI",
+        "desc": "海量AI应用免费使用，覆盖图文、音视频生成等全领域。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/coze-icon.png",
+        "href": "https://www.coze.ai/"
+      },
+      {
+        "title": "天工AI智能体广场",
+        "desc": "天工AI推出的智能体广场，集合多种AI智能体的平台。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/tg-ai-icon.png",
+        "href": "https://www.tg.ai/"
+      },
+      {
+        "title": "函子Zion",
+        "desc": "无代码开发工具，快速搭建AI Agent，落地商业应用。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/hzi-icon.png",
+        "href": "https://www.hanzi.ai/"
+      },
+      {
+        "title": "腾讯元器",
+        "desc": "腾讯推出的AI智能体创作与分发平台，支持添加提示词设定、插件、知识库等功能。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/tencent-icon.png",
+        "href": "https://www.tencent.com/"
+      },
+      {
+        "title": "Dify.AI",
+        "desc": "用于构建和管理生成式AI应用程序的平台，支持多种大型语言模型。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/dify-icon.png",
+        "href": "https://www.dify.ai/"
+      },
+      {
+        "title": "文心智能体平台AgentBuilder",
+        "desc": "百度推出的基于文心大模型的智能体平台，支持开发者根据行业领域、应用场景打造大模型时代的产品能力。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/wenxin-icon.png",
+        "href": "https://ai.baidu.com/"
+      }
+    ]
+  },
+  {
+    "title": "AI设计工具",
+    "value": "cate-24",
+    "icon": "mdi-palette",
+    "navItems": [
+      {
+        "title": "稿定AI",
+        "desc": "一站式AI设计工具集，提供免费AI绘图、图片转AI绘画、AI抠图消除等功能。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2024/01/devv-ai-icon.png",
+        "href": "https://www.gaoding.com/"
+      },
+      {
+        "title": "LiblibAI·哩布哩布AI",
+        "desc": "国内领先的AI图像创作平台和模型分享社区，支持多种风格的图像生成。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2024/05/phind-icon.png",
+        "href": "https://www.liblibai.com/"
+      },
+      {
+        "title": "阿贝智能",
+        "desc": "一站式AI绘本创作平台，适合副业变现和创作者使用。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2024/05/itingnao-ai-icon.png",
+        "href": "https://www.abe.ai/"
+      },
+      {
+        "title": "即梦",
+        "desc": "抖音旗下的免费AI图片创作工具，支持多种图像生成模式。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/doubao-icon.png",
+        "href": "https://jimeng.paluai.com/"
+      },
+      {
+        "title": "Midjourney",
+        "desc": "全球领先的AI图像生成工具，支持高质量图像创作。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/doubao-icon.png",
+        "href": "https://www.midjourney.com/"
+      },
+      {
+        "title": "Stable Diffusion",
+        "desc": "开源的AI图像生成模型，支持文本到图像的转换。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/doubao-icon.png",
+        "href": "https://stability.ai/"
+      },
+      {
+        "title": "Civitai",
+        "desc": "免费的AI图像绘画作品和模型分享平台，支持社区互动。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/doubao-icon.png",
+        "href": "https://civitai.com/"
+      },
+      {
+        "title": "堆友AI反应堆",
+        "desc": "阿里旗下堆友推出的多风格AI绘画生成器，支持多种风格的图像生成。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/doubao-icon.png",
+        "href": "https://www.douyou.com/"
+      },
+      {
+        "title": "炉米Lumi",
+        "desc": "字节跳动推出的AIGC图像创作平台，支持多种图像生成模式。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/doubao-icon.png",
+        "href": "https://www.lumi.ai/"
+      },
+      {
+        "title": "可灵AI",
+        "desc": "快手推出的AI图像和视频创作平台，支持多种图像生成模式。",
+        "img": "https://ai-bot.cn/wp-content/uploads/2023/08/doubao-icon.png",
+        "href": "https://www.keling.ai/"
+      }
+    ]
+  }
+  
+]
