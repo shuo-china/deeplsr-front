@@ -1,4 +1,7 @@
 <template>
+  <!-- 搜索栏 -->
+
+  <!-- 导航项 -->
   <div v-for="d in homeData" :id="d.value" :key="d.value" class="mb-12">
     <div class="mb-3 block items-center lg:flex">
       <div class="text-xl font-bold pr-4 py-1">{{ d.title }}</div>
@@ -10,8 +13,9 @@
         >
           <v-btn
             :id="c.value"
-            class="m-1"
+            class="m-1 leading-none"
             :color="isSelected ? 'primary' : undefined"
+            flat
             rounded
             size="small"
             @click="toggle"
@@ -43,6 +47,7 @@
           <v-tooltip
             activator="parent"
             location="bottom"
+            open-delay="500"
           >{{ i.desc }}</v-tooltip>
         </v-card>
       </v-col>

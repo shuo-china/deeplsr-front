@@ -12,7 +12,7 @@ declare module 'vue' {
     AppFooter: typeof import('./components/AppFooter.vue')['default']
     AppMain: typeof import('./components/AppMain.vue')['default']
     AppNavigation: typeof import('./components/AppNavigation.vue')['default']
-    HelloWorld: typeof import('./components/HelloWorld.vue')['default']
+    LoginDialog: typeof import('./components/LoginDialog.vue')['default']
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
   }
