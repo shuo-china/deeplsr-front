@@ -5,7 +5,7 @@
         <v-img src="/logo.png" />
       </div>
       <v-divider />
-      <v-list class="p-3 flex-1" :items="homeData" nav @click:select="handleSelect">
+      <v-list class="p-3 flex-1" :items="menus" nav @click:select="handleSelect">
         <template #prepend="{item}">
           <div v-if="item.icon" class="flex items-center pr-2">
             <v-icon :icon="item.icon" size="small" />
@@ -26,46 +26,59 @@
       <v-btn v-if="navigationEnabled" class="text-black/50 w-6 h-6" density="compact" icon="mdi-chevron-left" />
       <v-btn v-else class="text-black/50 w-6 h-6" density="compact" icon="mdi-chevron-right" />
     </div>
+
   </v-navigation-drawer>
 </template>
 
 <script lang="ts" setup>
   import { loginDialogContextKey } from '@/contexts/loginDialogContext'
+  import router from '@/router'
   import { useAppStore } from '@/stores/app'
-  import { useHomeStore } from '@/stores/home'
   import { useDisplay } from 'vuetify'
+  import cates from '@/api/cate.json'
+
+  interface MenuItem {
+    value: number
+    title: string
+    icon?: string
+    children?: MenuItem[]
+  }
 
   const loginDialogContext = inject(loginDialogContextKey)
 
   const { mobile } = useDisplay()
   const appStore = useAppStore()
-  const homeStore = useHomeStore()
+
   const { navigationEnabled } = storeToRefs(appStore)
   const { toggleNavigationEnabled } = appStore
-  const { homeData } = storeToRefs(homeStore)
+
+  const menus = ref<MenuItem[]>([])
+
+  const normalizeMenusData = data => {
+    const result: MenuItem[] = []
+    data.map(d => {
+      const item: MenuItem = {
+        value: d.id,
+        title: d.title,
+      }
+      if (d.icon) {
+        item.icon = d.icon
+      }
+      if (Array.isArray(d.children) && d.children.length > 0) {
+        item.children = normalizeMenusData(d.children)
+      }
+      result.push(item)
+    })
+    return result
+  }
 
   const handleSelect = e => {
-    if (e.path.length > 1) {
-      const parent = homeData.value.find(h => h.value === e.path[0])
-      if (parent && parent.children?.length) {
-        parent.currentChildrenIndex = parent.children.findIndex(p => p.value === e.path[1])
-      }
-
-    }
-
-    const element = document.getElementById(e.id);
-    if (element) {
-      const elementRect = element.getBoundingClientRect();
-      const offset = 34;
-      const scrollPosition = window.scrollY + elementRect.top - offset;
-
-      window.scrollTo({
-        top: scrollPosition,
-        behavior: 'smooth',
-      })
-    }
-
+    router.push(`/?cate_id=${e.id}`)
   }
+
+  onMounted(() => {
+    menus.value = normalizeMenusData(cates)
+  })
 </script>
 
 <style scoped lang="scss">
