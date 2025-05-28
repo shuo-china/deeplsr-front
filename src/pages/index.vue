@@ -98,7 +98,7 @@
       const element = document.getElementById('cate-' + cateId);
       if (element) {
         const elementRect = element.getBoundingClientRect();
-        const offset = 34;
+        const offset = 40;
         const scrollPosition = window.scrollY + elementRect.top - offset;
 
         window.scrollTo({

@@ -16,6 +16,7 @@
     "@mdi/font": "7.4.47",
     "@tailwindcss/vite": "^4.1.7",
     "@vueuse/core": "^13.2.0",
+    "axios": "^1.9.0",
     "install": "^0.13.0",
     "tailwindcss": "^4.1.7",
     "vee-validate": "^4.15.0",

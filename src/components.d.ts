@@ -15,5 +15,7 @@ declare module 'vue' {
     LoginDialog: typeof import('./components/LoginDialog.vue')['default']
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
+    Snackbar: typeof import('./components/Snackbar.vue')['default']
+    SnackbarQueue: typeof import('./components/SnackbarQueue.vue')['default']
   }
 }
