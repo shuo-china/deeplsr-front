@@ -50,23 +50,10 @@
 
 <script lang="ts" setup>
   import router from '@/router'
-  import sites from '@/api/site.json'
-  import cates from '@/api/cate.json'
+  import { type NavItem, useHomeStore } from '@/stores/home'
 
-  interface NavItem {
-    id: number
-    title: string
-    sites?: {
-      id: number
-      title: string
-      desc: string
-      img: string
-    }[]
-    children?: NavItem[]
-    currentChildrenIndex?: number
-  }
-
-  const navs = ref<NavItem[]>([])
+  const homeStore = useHomeStore()
+  const { navs } = storeToRefs(homeStore)
 
   const route = useRoute()
 
@@ -109,44 +96,23 @@
     }
   }
 
-  const normalizeSitesData = (cates, sites) => {
-    const result: NavItem[] = []
-    cates.map(c => {
-      const item: NavItem = {
-        id: c.id,
-        title: c.title,
-      }
-      if (Array.isArray(c.children) && c.children.length > 0) {
-        item.children = normalizeSitesData(c.children, sites)
-        item.currentChildrenIndex = 0
-      } else {
-        item.sites = sites.filter(s => s.cate_id === c.id).map(s => ({
-          id: s.id,
-          title: s.title,
-          desc: s.desc,
-          img: s.img,
-        }))
-      }
-      result.push(item)
-    })
-    return result
-  }
-
   watch(() => route.query.cate_id, v => {
     if (v !== null) {
       scrollToAnchor(+v)
     }
   })
 
-  onMounted(() => {
-    navs.value = normalizeSitesData(cates, sites)
-    nextTick(() => {
-      const urlParams = new URLSearchParams(window.location.search);
-      const cateId = urlParams.get('cate_id');
-      if (cateId) {
-        scrollToAnchor(+cateId)
-      }
-    })
+  const anchorLocation = () => {
+    const urlParams = new URLSearchParams(window.location.search);
+    const cateId = urlParams.get('cate_id');
+    if (cateId) {
+      scrollToAnchor(+cateId)
+    }
+  }
 
-  })
+  watch(navs, ()=> {
+    nextTick(() => {
+      anchorLocation()
+    })
+  }, { immediate: true })
 </script>

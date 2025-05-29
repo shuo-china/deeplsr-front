@@ -35,7 +35,7 @@
   import router from '@/router'
   import { useAppStore } from '@/stores/app'
   import { useDisplay } from 'vuetify'
-  import cates from '@/api/cate.json'
+  import { getCateTreeApi } from '@/api/cate'
 
   interface MenuItem {
     value: number
@@ -77,7 +77,10 @@
   }
 
   onMounted(() => {
-    menus.value = normalizeMenusData(cates)
+    getCateTreeApi().then(res =>{
+      menus.value = normalizeMenusData(res)
+    })
+
   })
 </script>
 
