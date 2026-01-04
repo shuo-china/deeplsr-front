@@ -5,4 +5,4 @@ export const wechat = {
 }
 
 // API地址
-export const apiBaseURL = 'http://192.168.7.169:1212'
+export const apiBaseURL = 'https://api.01english.com'
